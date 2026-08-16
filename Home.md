@@ -42,4 +42,12 @@ GameCube/Wii `.rvz`/`.wia`), 3DS `.cia`/`.3ds`/`.3dsx` (keys via `-s` /
 - [Architecture](Architecture)
 - [Reference](Reference)
 
+## Credits
+
+- **[LeXofLeviafan](https://github.com/LeXofLeviafan/)** — author of the
+  RALibretro RAHasher CLI this project is behaviorally compatible with and
+  that we use as the reference oracle in our parity test suite.
+- **[RetroAchievements](https://retroachievements.org)** / [rcheevos](https://github.com/RetroAchievements/rcheevos)
+  — the hashing engine, ported 1:1 (MIT).
+
 Full documentation site: <https://purelogiccode.github.io/RetroAchievementsSharp/>
